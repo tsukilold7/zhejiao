@@ -1,0 +1,11 @@
+{
+  "appId": "com.zhejiao.app",
+  "appName": "折角",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

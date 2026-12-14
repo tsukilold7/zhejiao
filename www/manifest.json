@@ -1,0 +1,21 @@
+{
+  "name": "折角 · 书影音记录",
+  "short_name": "折角",
+  "description": "书、影、音、剧、漫的个人记录与统计",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A0F1D",
+  "theme_color": "#0A84FF",
+  "lang": "zh-CN",
+  "shortcuts": [
+    { "name": "速记一笔", "short_name": "速记", "url": "./#qadd" },
+    { "name": "灵感探索", "short_name": "灵感", "url": "./#inspire" }
+  ],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
