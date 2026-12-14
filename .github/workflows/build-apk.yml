@@ -37,6 +37,9 @@ jobs:
       - name: Sync web assets
         run: npx cap sync android
 
+      - name: Generate app icons
+        run: npx capacitor-assets generate --android
+
       - name: Build debug APK
         working-directory: android
         run: ./gradlew assembleDebug --no-daemon
